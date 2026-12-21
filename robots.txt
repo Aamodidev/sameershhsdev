@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aamodidev.github.io/sameershhsdev/sitemap.xml
