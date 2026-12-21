@@ -3,392 +3,757 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sameer Shah — Full-Stack Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>SAMEERSHAHDEV — Software Engineering, Web &amp; Mobile App Studio (MSME Registered)</title>
     <meta name="description"
-        content="Sameer Shah is a full-stack developer from Bihar, India. He builds and ships Android apps and SaaS products end to end: AceNova, Paprio, Foilworth and Sendkora.">
-    <meta name="author" content="Sameer Shah">
-    <meta name="theme-color" content="#f5f2ea">
-    <meta name="color-scheme" content="light">
-
+        content="SAMEERSHAHDEV is a Government of India MSME (Udyam) registered software &amp; web engineering enterprise based in Purbi Champaran, Bihar, India. Makers of Sendkora and AceNova.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#060913">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="canonical" href="https://aamodidev.github.io/sameershhsdev/">
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Sameer Shah — Full-Stack Developer">
+    <meta property="og:title" content="SAMEERSHAHDEV — Software Engineering &amp; Digital Products">
     <meta property="og:description"
-        content="Full-stack developer building Android apps and SaaS products end to end. Maker of Sendkora, AceNova, Paprio and Foilworth.">
-    <meta property="og:locale" content="en_IN">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Sameer Shah — Full-Stack Developer">
-    <meta name="twitter:description"
-        content="Full-stack developer building Android apps and SaaS products end to end. Maker of Sendkora, AceNova, Paprio and Foilworth.">
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="styles.css">
+        content="MSME Udyam registered software &amp; web services enterprise (UDYAM-BR-11-0106937). Creators of Sendkora &amp; AceNova.">
+    <meta property="og:url" content="https://aamodidev.github.io/sameershhsdev/">
 
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Sameer Shah",
-        "jobTitle": "Full-Stack Developer",
-        "address": {
-            "@type": "PostalAddress",
-            "addressRegion": "Bihar",
-            "addressCountry": "IN"
-        },
-        "sameAs": [
-            "https://github.com/Aamodidev",
-            "https://sendkora.com"
-        ]
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SAMEERSHAHDEV",
+      "url": "https://aamodidev.github.io/sameershhsdev/",
+      "email": "sahanapraveen2006@gmail.com",
+      "telephone": "+91-73210-86174",
+      "foundingDate": "2026-03-17",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Amodei, Ramgarhwa",
+        "addressLocality": "Purbi Champaran",
+        "addressRegion": "Bihar",
+        "postalCode": "845433",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://github.com/Aamodidev",
+        "https://sendkora.com",
+        "https://play.google.com/store/apps/details?id=com.acenova.app"
+      ]
     }
     </script>
+
+    <style>
+        :root {
+            --bg: #060913;
+            --surface: rgba(14, 20, 34, 0.78);
+            --surface-solid: #0E1422;
+            --ink: #F1F5F9;
+            --ink-2: #94A3B8;
+            --ink-3: #64748B;
+            --line: rgba(148, 163, 184, 0.14);
+            --primary: #3B82F6;
+            --primary-soft: rgba(59, 130, 246, 0.14);
+            --emerald: #10B981;
+            --emerald-soft: rgba(16, 185, 129, 0.14);
+            --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        }
+
+        [data-theme="light"] {
+            --bg: #F8FAFC;
+            --surface: rgba(255, 255, 255, 0.88);
+            --surface-solid: #FFFFFF;
+            --ink: #0F172A;
+            --ink-2: #475569;
+            --ink-3: #64748B;
+            --line: rgba(15, 23, 42, 0.1);
+            --primary: #2563EB;
+            --primary-soft: rgba(37, 99, 235, 0.1);
+            --emerald: #059669;
+            --emerald-soft: rgba(5, 150, 105, 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background: var(--bg);
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font);
+            background: var(--bg);
+            color: var(--ink);
+            line-height: 1.55;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        #scene3d {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .page {
+            position: relative;
+            z-index: 2;
+        }
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: var(--surface);
+            backdrop-filter: saturate(160%) blur(16px);
+            -webkit-backdrop-filter: saturate(160%) blur(16px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .nav-inner {
+            max-width: 1120px;
+            margin: 0 auto;
+            height: 64px;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-badge {
+            font-family: var(--mono);
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--emerald);
+            background: var(--emerald-soft);
+            padding: 3px 9px;
+            border-radius: 999px;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 24px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--ink-2);
+        }
+
+        .nav-links a:hover {
+            color: var(--ink);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon-btn {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            border: 1px solid var(--line);
+            background: var(--surface-solid);
+            color: var(--ink);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 32px 20px 64px;
+        }
+
+        /* Hero */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 28px;
+            align-items: center;
+            padding: 20px 0 44px;
+        }
+
+        .gov-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: var(--mono);
+            font-size: 11.5px;
+            font-weight: 600;
+            color: var(--emerald);
+            background: var(--emerald-soft);
+            border: 1px solid rgba(16, 185, 129, 0.28);
+            padding: 6px 13px;
+            border-radius: 999px;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 {
+            margin: 0 0 14px;
+            font-size: clamp(32px, 5.5vw, 54px);
+            font-weight: 800;
+            letter-spacing: -0.035em;
+            line-height: 1.08;
+        }
+
+        .hero p {
+            margin: 0 0 24px;
+            font-size: 16px;
+            color: var(--ink-2);
+            max-width: 580px;
+        }
+
+        .cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn-primary {
+            padding: 12px 22px;
+            border-radius: 12px;
+            background: var(--primary);
+            color: #FFFFFF;
+            font-weight: 600;
+            font-size: 14.5px;
+        }
+
+        .btn-secondary {
+            padding: 12px 22px;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            background: var(--surface-solid);
+            color: var(--ink);
+            font-weight: 600;
+            font-size: 14.5px;
+        }
+
+        /* 3D Enterprise Registration Card */
+        .reg-card {
+            background: var(--surface);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 22px;
+            transform-style: preserve-3d;
+            transition: transform 0.18s ease;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+        }
+
+        .reg-title {
+            font-family: var(--mono);
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--emerald);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        .reg-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 10px 0;
+            border-top: 1px solid var(--line);
+            font-size: 13.5px;
+        }
+
+        .reg-row span:first-child {
+            color: var(--ink-3);
+        }
+
+        .reg-row span:last-child {
+            font-weight: 600;
+            text-align: right;
+        }
+
+        /* Sections */
+        .section {
+            padding: 28px 0;
+        }
+
+        .sec-kicker {
+            font-family: var(--mono);
+            font-size: 12px;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 4px;
+        }
+
+        .sec-title {
+            margin: 0 0 20px;
+            font-size: clamp(22px, 3.5vw, 30px);
+            font-weight: 800;
+            letter-spacing: -0.025em;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        .card {
+            background: var(--surface);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            padding: 22px;
+            transition: transform 0.18s ease, border-color 0.18s ease;
+        }
+
+        .card:hover {
+            border-color: rgba(59, 130, 246, 0.35);
+        }
+
+        .card h3 {
+            margin: 0 0 8px;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .card p {
+            margin: 0;
+            font-size: 14px;
+            color: var(--ink-2);
+        }
+
+        .nic-code {
+            display: inline-block;
+            font-family: var(--mono);
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--primary);
+            background: var(--primary-soft);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+
+        .status-live {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: var(--mono);
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--emerald);
+            background: var(--emerald-soft);
+            padding: 4px 10px;
+            border-radius: 999px;
+        }
+
+        .card-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .card-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 14px;
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .panel {
+            background: var(--surface);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            overflow: hidden;
+        }
+
+        .panel-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 14px 20px;
+            font-size: 14px;
+        }
+
+        .panel-row + .panel-row {
+            border-top: 1px solid var(--line);
+        }
+
+        .panel-row strong {
+            display: block;
+            font-size: 14.5px;
+        }
+
+        .panel-row span {
+            color: var(--ink-2);
+            font-size: 13.5px;
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            padding: 24px 20px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--ink-3);
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                display: flex;
+            }
+            .hero {
+                grid-template-columns: 1.15fr 0.85fr;
+                padding: 40px 0 56px;
+            }
+            .grid-3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .grid-2 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
 </head>
 
-<body id="top">
-    <a class="skip-link" href="#work">Skip to content</a>
+<body>
+    <canvas id="scene3d" aria-hidden="true"></canvas>
 
-    <header class="site-header" id="site-header">
-        <div class="wrap header-inner">
-            <a class="brand" href="#top" aria-label="Sameer Shah — home">
-                Sameer Shah<span class="brand-dot">.</span>
-            </a>
-
-            <nav class="desktop-nav" aria-label="Main">
-                <a href="#work">Work</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
-            </nav>
-
-            <div class="header-actions">
-                <a class="pill pill-available" href="#contact">
-                    <span class="status-dot" aria-hidden="true"></span>
-                    Available
+    <div class="page">
+        <header class="navbar">
+            <div class="nav-inner">
+                <a href="#top" class="brand">
+                    <span>SAMEERSHAHDEV</span>
+                    <span class="brand-badge">MSME UDYAM</span>
                 </a>
-                <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"
-                    aria-controls="mobile-menu">
-                    <span></span>
-                    <span></span>
-                </button>
+                <nav class="nav-links" aria-label="Primary">
+                    <a href="#services">Services</a>
+                    <a href="#products">Products</a>
+                    <a href="#registration">Registration</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="nav-actions">
+                    <button id="themeBtn" class="icon-btn" type="button" aria-label="Toggle theme">
+                        <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5" />
+                            <line x1="12" y1="1" x2="12" y2="3" />
+                            <line x1="12" y1="21" x2="12" y2="23" />
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                            <line x1="1" y1="12" x2="3" y2="12" />
+                            <line x1="21" y1="12" x2="23" y2="12" />
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </svg>
+                    </button>
+                </div>
             </div>
-        </div>
-    </header>
+        </header>
 
-    <div class="mobile-menu" id="mobile-menu" hidden>
-        <nav aria-label="Mobile">
-            <a href="#work"><span>01</span> Work</a>
-            <a href="#about"><span>02</span> About</a>
-            <a href="#contact"><span>03</span> Contact</a>
-        </nav>
-        <p class="mobile-menu-foot">Ramgarhwa, Bihar, India</p>
-    </div>
-
-    <main>
-        <!-- Hero -->
-        <section class="hero" aria-labelledby="hero-title">
-            <div class="wrap">
-                <p class="eyebrow reveal">
-                    <span class="eyebrow-dot" aria-hidden="true"></span>
-                    Full-stack developer · Bihar, India
-                </p>
-
-                <h1 class="hero-title reveal" id="hero-title" style="--d: 60ms">
-                    Sameer <em>Shah</em>
-                </h1>
-
-                <div class="hero-bottom">
-                    <p class="hero-lede reveal" style="--d: 120ms">
-                        I build and ship complete products — Android apps on Google Play and SaaS that runs in
-                        production. Design, front end, back end, infrastructure: one developer, the whole stack.
+        <main id="top" class="container">
+            <!-- HERO -->
+            <section class="hero">
+                <div>
+                    <div class="gov-pill">GOVT. OF INDIA MSME REGISTERED ENTERPRISE · SERVICES</div>
+                    <h1>Software Engineering, Web Systems &amp; Digital Products</h1>
+                    <p>
+                        <strong>SAMEERSHAHDEV</strong> is an MSME (Udyam) registered technology enterprise based in Purbi Champaran, Bihar, India — delivering custom software programming, modern web platforms, mobile applications, and domain security SaaS products.
                     </p>
-                    <div class="hero-actions reveal" style="--d: 180ms">
-                        <a class="btn btn-solid" href="#work">
-                            Selected work
-                            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor"
-                                stroke-width="1.6" aria-hidden="true">
-                                <path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" />
-                            </svg>
-                        </a>
-                        <a class="btn btn-ghost" href="https://sendkora.com" target="_blank" rel="noopener noreferrer">
-                            sendkora.com
-                            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor"
-                                stroke-width="1.6" aria-hidden="true">
-                                <path d="M4 12 12 4M6 4h6v6" />
-                            </svg>
-                        </a>
+                    <div class="cta-row">
+                        <a href="#products" class="btn-primary">View Live Products</a>
+                        <a href="#contact" class="btn-secondary">Official Contact</a>
                     </div>
                 </div>
 
-                <dl class="hero-stats reveal" style="--d: 240ms">
-                    <div>
-                        <dt>Products shipped</dt>
-                        <dd>4</dd>
+                <!-- 3D Enterprise Info Card -->
+                <div class="reg-card tilt">
+                    <div class="reg-title">Enterprise Verification Summary</div>
+                    <div class="reg-row">
+                        <span>Enterprise Name</span>
+                        <span>SAMEERSHAHDEV</span>
                     </div>
-                    <div>
-                        <dt>Apps on Google Play</dt>
-                        <dd>3</dd>
+                    <div class="reg-row">
+                        <span>Udyam Reg. No.</span>
+                        <span style="font-family: var(--mono);">UDYAM-BR-11-0106937</span>
                     </div>
-                    <div>
-                        <dt>SaaS in production</dt>
-                        <dd>1</dd>
+                    <div class="reg-row">
+                        <span>Enterprise Type</span>
+                        <span>Micro · Services</span>
                     </div>
-                    <div>
-                        <dt>Based in</dt>
-                        <dd class="dd-small">Bihar, IN</dd>
+                    <div class="reg-row">
+                        <span>Incorporation Date</span>
+                        <span>17 March 2026</span>
                     </div>
-                </dl>
-            </div>
-        </section>
-
-        <!-- Ticker -->
-        <div class="ticker" aria-hidden="true">
-            <div class="ticker-track">
-                <div class="ticker-group">
-                    <span>Sendkora</span><i>✦</i>
-                    <span>AceNova</span><i>✦</i>
-                    <span>Paprio</span><i>✦</i>
-                    <span>Foilworth</span><i>✦</i>
-                    <span>Android</span><i>✦</i>
-                    <span>SaaS</span><i>✦</i>
-                    <span>Full-stack</span><i>✦</i>
+                    <div class="reg-row">
+                        <span>Location</span>
+                        <span>Purbi Champaran, Bihar (845433)</span>
+                    </div>
                 </div>
-                <div class="ticker-group">
-                    <span>Sendkora</span><i>✦</i>
-                    <span>AceNova</span><i>✦</i>
-                    <span>Paprio</span><i>✦</i>
-                    <span>Foilworth</span><i>✦</i>
-                    <span>Android</span><i>✦</i>
-                    <span>SaaS</span><i>✦</i>
-                    <span>Full-stack</span><i>✦</i>
+            </section>
+
+            <!-- NIC SERVICES -->
+            <section id="services" class="section">
+                <div class="sec-kicker">Registered Business Activities (NIC)</div>
+                <h2 class="sec-title">Core Services</h2>
+                <div class="grid-3">
+                    <div class="card tilt">
+                        <span class="nic-code">NIC 62011 · Programming</span>
+                        <h3>Custom Software Development</h3>
+                        <p>Writing, modifying, and testing client-specific software, APIs, cloud backends, and mobile applications.</p>
+                    </div>
+                    <div class="card tilt">
+                        <span class="nic-code">NIC 62012 · Web Design</span>
+                        <h3>Web-Page &amp; SaaS Engineering</h3>
+                        <p>Designing and deploying responsive, accessible web applications using Next.js, Cloudflare, and Vercel.</p>
+                    </div>
+                    <div class="card tilt">
+                        <span class="nic-code">NIC 58201 · Publishing</span>
+                        <h3>Software &amp; App Publishing</h3>
+                        <p>Publishing and maintaining cross-platform applications and SaaS tools across Google Play and the web.</p>
+                    </div>
                 </div>
-            </div>
-        </div>
+            </section>
 
-        <!-- Work -->
-        <section class="section" id="work" aria-labelledby="work-title">
-            <div class="wrap">
-                <div class="section-head reveal">
-                    <span class="section-index">01</span>
-                    <span class="section-rule" aria-hidden="true"></span>
-                    <span class="section-label">Work</span>
-                </div>
-
-                <div class="section-intro">
-                    <h2 class="section-title reveal" id="work-title">Selected work</h2>
-                    <p class="section-sub reveal" style="--d: 60ms">Four products built and shipped end to end.
-                        Open any one of them.</p>
-                </div>
-
-                <div class="work-list">
-                    <a class="work-item reveal" href="https://sendkora.com" target="_blank" rel="noopener noreferrer">
-                        <span class="work-index">01</span>
-                        <span class="work-main">
-                            <span class="work-title">Sendkora <span class="work-kind">SaaS · Live</span></span>
-                            <span class="work-desc">Email deliverability and DMARC monitoring. Teams and agencies
-                                scan a domain’s SPF, DKIM, DMARC and TLS records, fix what’s broken with copy-paste
-                                records, and get alerts when something drifts. Live at sendkora.com with paid
-                                plans.</span>
-                            <span class="work-meta">
-                                <span>Email authentication</span>
-                                <span>DNS</span>
-                                <span>Monitoring</span>
-                            </span>
-                        </span>
-                        <span class="work-arrow" aria-hidden="true">
-                            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor"
-                                stroke-width="1.6">
-                                <path d="M4 12 12 4M6 4h6v6" />
-                            </svg>
-                        </span>
-                    </a>
-
-                    <a class="work-item reveal" href="https://play.google.com/store/apps/details?id=com.acenova.app"
-                        target="_blank" rel="noopener noreferrer">
-                        <span class="work-index">02</span>
-                        <span class="work-main">
-                            <span class="work-title">AceNova <span class="work-kind">Android · Google Play</span></span>
-                            <span class="work-desc">An AI homework and tutor app for students in grades 6–12. Snap a
-                                problem for step-by-step math, talk to a live voice tutor in 80+ languages, and turn
-                                PDFs or YouTube lectures into notes, flashcards and practice quizzes.</span>
-                            <span class="work-meta">
-                                <span>Android</span>
-                                <span>AI tutor</span>
-                                <span>EdTech</span>
-                            </span>
-                        </span>
-                        <span class="work-arrow" aria-hidden="true">
-                            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor"
-                                stroke-width="1.6">
-                                <path d="M4 12 12 4M6 4h6v6" />
-                            </svg>
-                        </span>
-                    </a>
-
-                    <a class="work-item reveal" href="https://play.google.com/store/apps/details?id=com.paprio.paprio"
-                        target="_blank" rel="noopener noreferrer">
-                        <span class="work-index">03</span>
-                        <span class="work-main">
-                            <span class="work-title">Paprio <span class="work-kind">Android · Google Play</span></span>
-                            <span class="work-desc">A privacy-first PDF scanner. No login, on-device OCR, camera scans
-                                with edge detection, receipt tracking and clean PDFs you can share anywhere. Scans
-                                stay on the phone.</span>
-                            <span class="work-meta">
-                                <span>Flutter</span>
-                                <span>On-device OCR</span>
-                                <span>Offline-first</span>
-                            </span>
-                        </span>
-                        <span class="work-arrow" aria-hidden="true">
-                            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor"
-                                stroke-width="1.6">
-                                <path d="M4 12 12 4M6 4h6v6" />
-                            </svg>
-                        </span>
-                    </a>
-
-                    <a class="work-item reveal" href="https://play.google.com/store/search?q=Foilworth&c=apps"
-                        target="_blank" rel="noopener noreferrer">
-                        <span class="work-index">04</span>
-                        <span class="work-main">
-                            <span class="work-title">Foilworth <span class="work-kind">Android · Google Play</span></span>
-                            <span class="work-desc">An Android app shipped on Google Play. More about this one
-                                soon.</span>
-                            <span class="work-meta">
-                                <span>Android</span>
-                                <span>Mobile</span>
-                            </span>
-                        </span>
-                        <span class="work-arrow" aria-hidden="true">
-                            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor"
-                                stroke-width="1.6">
-                                <path d="M4 12 12 4M6 4h6v6" />
-                            </svg>
-                        </span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- About -->
-        <section class="section section-tinted" id="about" aria-labelledby="about-title">
-            <div class="wrap">
-                <div class="section-head reveal">
-                    <span class="section-index">02</span>
-                    <span class="section-rule" aria-hidden="true"></span>
-                    <span class="section-label">About</span>
-                </div>
-
-                <div class="about-grid">
-                    <div class="about-lead">
-                        <h2 class="section-title reveal" id="about-title">The whole stack, <em>one</em> developer.
-                        </h2>
-                        <dl class="facts reveal" style="--d: 80ms">
-                            <div>
-                                <dt>Based in</dt>
-                                <dd>Ramgarhwa, Bihar, India</dd>
-                            </div>
-                            <div>
-                                <dt>Focus</dt>
-                                <dd>Mobile, web & backend</dd>
-                            </div>
-                            <div>
-                                <dt>Currently</dt>
-                                <dd>Building Sendkora</dd>
-                            </div>
-                            <div>
-                                <dt>Age</dt>
-                                <dd><span id="age">12</span> years · born 2014</dd>
-                            </div>
-                            <div>
-                                <dt>Availability</dt>
-                                <dd>Open for freelance</dd>
-                            </div>
-                        </dl>
+            <!-- LIVE PRODUCTS -->
+            <section id="products" class="section">
+                <div class="sec-kicker">Published Software</div>
+                <h2 class="sec-title">Products</h2>
+                <div class="grid-2">
+                    <div class="card tilt">
+                        <div class="card-head">
+                            <h3>Sendkora</h3>
+                            <span class="status-live">Live</span>
+                        </div>
+                        <p>Self-serve SaaS platform for email deliverability, DNS authentication (SPF, DMARC), and SSL/TLS domain security monitoring.</p>
+                        <a href="https://sendkora.com" target="_blank" rel="noopener" class="card-link">sendkora.com ↗</a>
                     </div>
 
-                    <div class="about-body">
-                        <p class="reveal">I’m Sameer Shah, a full-stack developer from Ramgarhwa, Bihar. I build
-                            products end to end: the interface people touch, the API underneath it, and the
-                            infrastructure that keeps it running.</p>
-                        <p class="reveal" style="--d: 60ms">My work ships. AceNova, Paprio and Foilworth are Android
-                            apps on Google Play, and Sendkora is a paid SaaS at sendkora.com. I like privacy-first
-                            software, interfaces with nothing extra, and owning the whole problem instead of one
-                            slice of it.</p>
-                        <p class="reveal" style="--d: 120ms">Open to freelance work and collaborations.</p>
+                    <div class="card tilt">
+                        <div class="card-head">
+                            <h3>AceNova</h3>
+                            <span class="status-live">Live</span>
+                        </div>
+                        <p>AI-powered learning companion mobile application for Grade 6–12 students built with Flutter, Firebase, and Gemini AI.</p>
+                        <a href="https://play.google.com/store/apps/details?id=com.acenova.app" target="_blank" rel="noopener" class="card-link">Google Play Store ↗</a>
+                    </div>
 
-                        <div class="toolkit reveal" style="--d: 160ms">
+                    <div class="card tilt">
+                        <div class="card-head">
+                            <h3>Foilworth</h3>
+                            <span class="nic-code" style="margin: 0;">Product</span>
+                        </div>
+                        <p>Software application built and maintained under SAMEERSHAHDEV.</p>
+                    </div>
+
+                    <div class="card tilt">
+                        <div class="card-head">
+                            <h3>Paprio</h3>
+                            <span class="nic-code" style="margin: 0;">Product</span>
+                        </div>
+                        <p>Software application built and maintained under SAMEERSHAHDEV.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OFFICIAL REGISTRATION & CONTACT -->
+            <section id="registration" class="section">
+                <div class="sec-kicker">Official Details &amp; Compliance</div>
+                <h2 class="sec-title">Enterprise &amp; Contact Information</h2>
+                <div id="contact" class="grid-2">
+                    <div class="panel">
+                        <div class="panel-row">
                             <div>
-                                <h3>Mobile</h3>
-                                <p>Flutter · Dart · Android · Play Billing</p>
+                                <strong>Official Enterprise Name</strong>
+                                <span>SAMEERSHAHDEV (Unit: Sameershahdev)</span>
                             </div>
+                        </div>
+                        <div class="panel-row">
                             <div>
-                                <h3>Web</h3>
-                                <p>HTML · CSS · JavaScript · TypeScript · Node.js</p>
+                                <strong>Udyam Registration Number</strong>
+                                <span style="font-family: var(--mono);">UDYAM-BR-11-0106937 (Ministry of MSME, Govt. of India)</span>
                             </div>
+                        </div>
+                        <div class="panel-row">
                             <div>
-                                <h3>Platform</h3>
-                                <p>Cloudflare Workers · Vercel · Supabase · Firebase</p>
-                            </div>
-                            <div>
-                                <h3>Email & DNS</h3>
-                                <p>SPF · DKIM · DMARC · TLS</p>
+                                <strong>Registered Office Address</strong>
+                                <span>Amodei, Ramgarhwa, Purbi Champaran, Bihar - 845433, India</span>
                             </div>
                         </div>
                     </div>
+
+                    <div class="panel">
+                        <a href="mailto:sahanapraveen2006@gmail.com" class="panel-row">
+                            <div>
+                                <strong>Official Email</strong>
+                                <span>sahanapraveen2006@gmail.com</span>
+                            </div>
+                            <span>↗</span>
+                        </a>
+                        <a href="tel:+917321086174" class="panel-row">
+                            <div>
+                                <strong>Phone / WhatsApp</strong>
+                                <span>+91 73210 86174</span>
+                            </div>
+                            <span>↗</span>
+                        </a>
+                        <a href="https://github.com/Aamodidev" target="_blank" rel="noopener" class="panel-row">
+                            <div>
+                                <strong>GitHub Organization / Developer</strong>
+                                <span>github.com/Aamodidev</span>
+                            </div>
+                            <span>↗</span>
+                        </a>
+                    </div>
                 </div>
-            </div>
-        </section>
+            </section>
+        </main>
 
-        <!-- Contact -->
-        <section class="contact" id="contact" aria-labelledby="contact-title">
-            <div class="wrap">
-                <div class="section-head reveal">
-                    <span class="section-index">03</span>
-                    <span class="section-rule" aria-hidden="true"></span>
-                    <span class="section-label">Contact</span>
-                </div>
+        <footer>
+            © 2026 SAMEERSHAHDEV · MSME Udyam Registered (UDYAM-BR-11-0106937) · Purbi Champaran, Bihar, India
+        </footer>
+    </div>
 
-                <h2 class="contact-title reveal" id="contact-title">Have something to <em>ship?</em></h2>
-                <p class="contact-sub reveal" style="--d: 60ms">Freelance work, a product idea, or a question about
-                    Sendkora or the apps — email or WhatsApp gets me fastest.</p>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const root = document.documentElement;
+            const themeBtn = document.getElementById('themeBtn');
+            const themeIcon = document.getElementById('themeIcon');
 
-                <div class="contact-links">
-                    <a class="contact-link reveal" href="mailto:sahanapraveen2006@gmail.com">
-                        <span class="contact-label">Email</span>
-                        <span class="contact-value">sahanapraveen2006@gmail.com</span>
-                        <span class="contact-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="contact-link reveal" href="https://wa.me/917321086174" target="_blank"
-                        rel="noopener noreferrer">
-                        <span class="contact-label">WhatsApp</span>
-                        <span class="contact-value">+91 73210 86174</span>
-                        <span class="contact-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="contact-link reveal" href="https://github.com/Aamodidev" target="_blank"
-                        rel="noopener noreferrer">
-                        <span class="contact-label">GitHub</span>
-                        <span class="contact-value">github.com/Aamodidev</span>
-                        <span class="contact-arrow" aria-hidden="true">↗</span>
-                    </a>
-                </div>
+            function applyTheme(t) {
+                if (t === 'light') {
+                    root.setAttribute('data-theme', 'light');
+                    themeIcon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+                } else {
+                    root.removeAttribute('data-theme');
+                    themeIcon.innerHTML = '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>';
+                }
+            }
+            applyTheme(localStorage.getItem('theme') || 'dark');
+            themeBtn.addEventListener('click', function () {
+                const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+                localStorage.setItem('theme', next);
+                applyTheme(next);
+                if (window.__setCorp3D) window.__setCorp3D(next);
+            });
 
-                <footer class="footer">
-                    <p>© <span id="year">2026</span> Sameer Shah</p>
-                    <p>Ramgarhwa, Bihar, India</p>
-                    <a href="#top">Back to top ↑</a>
-                </footer>
-            </div>
-        </section>
-    </main>
+            const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!prefersReduced && window.matchMedia('(pointer: fine)').matches) {
+                document.querySelectorAll('.tilt').forEach(function (el) {
+                    el.addEventListener('pointermove', function (e) {
+                        const r = el.getBoundingClientRect();
+                        const x = (e.clientX - r.left) / r.width;
+                        const y = (e.clientY - r.top) / r.height;
+                        el.style.transform = 'rotateX(' + ((0.5 - y) * 5).toFixed(2) + 'deg) rotateY(' + ((x - 0.5) * 5).toFixed(2) + 'deg)';
+                    });
+                    el.addEventListener('pointerleave', function () {
+                        el.style.transform = 'rotateX(0deg) rotateY(0deg)';
+                    });
+                });
+            }
 
-    <script src="script.js"></script>
+            if (!prefersReduced && window.THREE) {
+                const canvas = document.getElementById('scene3d');
+                const renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
+                renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+                renderer.setSize(window.innerWidth, window.innerHeight);
+
+                const scene = new THREE.Scene();
+                const camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 100);
+                camera.position.z = 8;
+
+                const globeGeo = new THREE.IcosahedronGeometry(2.5, 2);
+                const globeMat = new THREE.MeshBasicMaterial({ color: 0x3B82F6, wireframe: true, transparent: true, opacity: 0.14 });
+                const globe = new THREE.Mesh(globeGeo, globeMat);
+                globe.position.set(2.1, 0.1, -2);
+                scene.add(globe);
+
+                window.__setCorp3D = function (t) {
+                    if (t === 'light') {
+                        globeMat.color.setHex(0x2563EB);
+                        globeMat.opacity = 0.12;
+                    } else {
+                        globeMat.color.setHex(0x3B82F6);
+                        globeMat.opacity = 0.15;
+                    }
+                };
+                window.__setCorp3D(root.getAttribute('data-theme') || 'dark');
+
+                let tx = 0, ty = 0;
+                window.addEventListener('pointermove', function (e) {
+                    tx = (e.clientX / window.innerWidth - 0.5) * 0.5;
+                    ty = (e.clientY / window.innerHeight - 0.5) * 0.3;
+                }, { passive: true });
+
+                window.addEventListener('resize', function () {
+                    camera.aspect = window.innerWidth / window.innerHeight;
+                    camera.updateProjectionMatrix();
+                    renderer.setSize(window.innerWidth, window.innerHeight);
+                }, { passive: true });
+
+                let raf = null;
+                function loop() {
+                    raf = requestAnimationFrame(loop);
+                    globe.rotation.y += 0.0018;
+                    globe.rotation.x += 0.0008;
+                    camera.position.x += (tx - camera.position.x) * 0.04;
+                    camera.position.y += (-ty - camera.position.y) * 0.04;
+                    camera.lookAt(0, 0, -1);
+                    renderer.render(scene, camera);
+                }
+
+                document.addEventListener('visibilitychange', function () {
+                    if (document.hidden && raf) {
+                        cancelAnimationFrame(raf);
+                        raf = null;
+                    } else if (!document.hidden && !raf) {
+                        loop();
+                    }
+                });
+
+                loop();
+            }
+        });
+    </script>
 </body>
 
 </html>
